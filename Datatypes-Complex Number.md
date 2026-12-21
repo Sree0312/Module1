@@ -22,10 +22,12 @@ print(x.imag)
 ```
 
 ## Output
+```
 Enter the real part: 3
 Enter the imaginary part: 5
 (3+5j)
 3.0
 5.0
+```
 ## Result
 The Python program to create a complex number from two integers and display its real and imaginary parts was executed and verified successfully.
