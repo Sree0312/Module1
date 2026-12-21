@@ -26,3 +26,4 @@ Enter a number: 4
 EVEN
 ```
 ## Result
+The Python program to check whether a given number is even or odd using if...else statements was executed and verified successfully.
