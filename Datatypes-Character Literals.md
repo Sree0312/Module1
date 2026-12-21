@@ -15,7 +15,9 @@ print(ch1)
 print(ch2)
 ```
 ## Output
+```
 T
 a
+```
 ## Result
 The Python program printing the character literals 'T' and 'a' was executed and verified successfully.
