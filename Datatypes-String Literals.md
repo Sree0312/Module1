@@ -14,7 +14,9 @@ men_stepped_on_the_moon = input("Enter a string: ")
 print(men_stepped_on_the_moon)
 ```
 ## Output
+```
 Enter a string: Apollo 11 landed in 1969
 Apollo 11 landed in 1969
+```
 ## Result
 The Python program to read and print a string literal from user input was executed and verified successfully.
